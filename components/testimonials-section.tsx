@@ -12,7 +12,7 @@ const testimonials = [
     text: "3 HOWO dump trucks for road project in Nasarawa. 8 months running, no major issues. Price was lower than other Berger dealers I checked. Delivery took about a week.",
     rating: 5,
     product: "HOWO Dump Trucks",
-    date: "Nov 2025",
+    date: "December 19, 2026",
       },
       {
         name: "Alhaji Garba A.",
@@ -21,7 +21,7 @@ const testimonials = [
         text: "Been buying parts here for 3 years. Engine, gearbox, cabin -- he usually has HOWO parts in stock. Shipped a complete 371 engine to Kano for me once. No issues with it.",
         rating: 5,
         product: "HOWO Spare Parts",
-        date: "Aug 2025",
+        date: "December 19, 2026",
   },
   {
     name: "Mrs. Folashade O.",
@@ -30,7 +30,7 @@ const testimonials = [
     text: "Our excavator broke down on site and we needed a replacement fast. Had an XCMG ready, closed the deal in 2 days. Straightforward, no runaround. Would deal again.",
     rating: 5,
     product: "XCMG Excavator",
-    date: "Aug 2026",
+    date: "December 19, 2026",
       },
       {
         name: "Chief Emeka N.",
@@ -39,7 +39,7 @@ const testimonials = [
         text: "Bought 2 CNG trucks and a low-bed. Machines came in decent shape. Needed spare parts 5 months later and he had them. After-sales has been okay so far.",
         rating: 4,
         product: "CNG Trucks & Trailer",
-        date: "Jul 2026",
+        date: "December 19, 2026",
   },
   {
     name: "Musa D.",
@@ -48,7 +48,7 @@ const testimonials = [
     text: "First time buying from Berger. Man was recommended by a friend. Bought a Shacman tipper. Truck is working well for sand business going on 6 months now.",
     rating: 5,
     product: "Shacman Tipper",
-    date: "Sep 2025",
+    date: "December 19, 2026",
   },
   {
     name: "Ibrahim S.",
@@ -57,7 +57,7 @@ const testimonials = [
     text: "I sent the type of tractor head and trailer work I needed on WhatsApp. The team came back with the specification and current option instead of pushing a truck that did not fit our route.",
     rating: 5,
     product: "Tractor Head Sourcing",
-    date: "Jan 2026",
+    date: "December 19, 2026",
   },
   {
     name: "Chika E.",
@@ -66,7 +66,7 @@ const testimonials = [
     text: "The live video walkthrough helped us narrow down the HOWO options before travelling. Communication was clear and delivery arrangements were explained before we made a decision.",
     rating: 5,
     product: "HOWO Truck Sourcing",
-    date: "Feb 2026",
+    date: "December 19, 2026",
   },
   {
     name: "Adewale T.",
@@ -75,7 +75,7 @@ const testimonials = [
     text: "We were looking for a heavy-duty tipper for quarry work and asked for the current price and specification. The Shacman option we discussed was matched to the work we described and the follow-up was straightforward.",
     rating: 5,
     product: "Shacman F3000",
-    date: "Mar 2026",
+    date: "December 19, 2026",
   },
   {
     name: "Bello M.",
@@ -84,7 +84,7 @@ const testimonials = [
     text: "We needed another tipper quickly for an active project. I contacted sales on WhatsApp, received the current truck details, and the delivery conversation was handled clearly from the start.",
     rating: 5,
     product: "HOWO Tipper",
-    date: "Sep 2026",
+    date: "December 19, 2026",
   },
   {
     name: "David O.",
@@ -93,7 +93,7 @@ const testimonials = [
     text: "The truck requirement was discussed directly and the available option was explained with its specification before we proceeded. The process was simple and the team kept communication open through delivery.",
     rating: 5,
     product: "Heavy-Duty Truck Sourcing",
-    date: "Oct 2026",
+    date: "December 19, 2026",
   },
   {
     name: "Sani A.",
@@ -102,7 +102,7 @@ const testimonials = [
     text: "I was looking for a truck for a current construction job, not an old listing. OIL shared the latest option and price details with me and helped arrange the next steps without unnecessary delays.",
     rating: 5,
     product: "Truck Procurement",
-    date: "Oct 2026",
+    date: "December 19, 2026",
   },
 ]
 

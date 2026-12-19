@@ -47,8 +47,8 @@ export default function BestTrucksInLagos2026Blog() {
         "url": "https://www.oludareinvestmentltd.com.ng/images/logo/oil-logo-full.jpg"
       }
     },
-    "datePublished": "2026-08-05",
-    "dateModified": "2026-08-05"
+    "datePublished": "2026-12-19",
+    "dateModified": "2026-12-19"
   }
 
   return (
@@ -74,7 +74,7 @@ export default function BestTrucksInLagos2026Blog() {
 
           <div className="mb-10 flex flex-wrap items-center gap-6 text-xs sm:text-sm text-muted-foreground border-y border-border py-4">
             <span className="flex items-center gap-2"><User className="h-4 w-4 text-accent" /> Engr. Oludare & OIL Team</span>
-            <span className="flex items-center gap-2"><Calendar className="h-4 w-4 text-accent" /> August 5, 2026</span>
+            <span className="flex items-center gap-2"><Calendar className="h-4 w-4 text-accent" /> December 19, 2026</span>
             <span className="flex items-center gap-2"><Clock className="h-4 w-4 text-accent" /> 16 min comprehensive read</span>
           </div>
 

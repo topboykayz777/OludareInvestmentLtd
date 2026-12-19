@@ -40,8 +40,8 @@ export default function HaulageBusinessBlog() {
         "url": "https://www.oludareinvestmentltd.com.ng/images/logo/oil-logo-full.jpg"
       }
     },
-    "datePublished": "2026-05-25",
-    "dateModified": "2026-05-25"
+    "datePublished": "2026-12-19",
+    "dateModified": "2026-12-19"
   }
 
   return (
@@ -61,7 +61,7 @@ export default function HaulageBusinessBlog() {
           
           <div className="mb-10 flex flex-wrap items-center gap-6 text-sm text-muted-foreground border-y border-border py-4">
                       <span className="flex items-center gap-2"><User className="h-4 w-4" /> Sales Team</span>
-                      <span className="flex items-center gap-2"><Calendar className="h-4 w-4" /> May 25, 2026</span>
+                      <span className="flex items-center gap-2"><Calendar className="h-4 w-4" /> December 19, 2026</span>
                       <span className="flex items-center gap-2"><Clock className="h-4 w-4" /> 15 min read</span>
                     </div>
 
