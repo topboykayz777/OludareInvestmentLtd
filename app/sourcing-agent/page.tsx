@@ -4,6 +4,7 @@ import { LandingHero } from "@/components/landing-hero"
 import { ContactSection } from "@/components/contact-section"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { ShieldCheck, Search, FileCheck, Truck, Video, UserCheck } from "lucide-react"
+import { PageSeoSchema } from "@/components/page-seo-schema"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -44,6 +45,7 @@ export default function SourcingAgentPage() {
 
   return (
     <main>
+      <PageSeoSchema path="/sourcing-agent" name="Truck Sourcing Agent in Lagos" description="Independent truck sourcing and inspection support from Ojodu Berger for buyers across Nigeria." breadcrumbLabel="Sourcing Agent" />
       <Header />
       <LandingHero 
         title="Your Trusted Independent Truck Agent in Lagos"

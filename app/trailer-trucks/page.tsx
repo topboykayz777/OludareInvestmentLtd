@@ -4,6 +4,7 @@ import { LandingHero } from "@/components/landing-hero"
 import { CategoryInventory } from "@/components/category-inventory"
 import { ContactSection } from "@/components/contact-section"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { PageSeoSchema } from "@/components/page-seo-schema"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 export default function TrailerTrucksPage() {
   return (
     <main>
+      <PageSeoSchema path="/trailer-trucks" name="Trailer Trucks and Low-Beds in Nigeria" description="Trailer trucks, flatbeds, low-beds, and tractor heads for logistics and heavy equipment transport in Nigeria." breadcrumbLabel="Trailer Trucks" />
       <Header />
       <LandingHero 
         title="Trailers & Long-Haul Logistics"

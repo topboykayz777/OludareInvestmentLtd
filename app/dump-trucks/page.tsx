@@ -4,6 +4,7 @@ import { LandingHero } from "@/components/landing-hero"
 import { CategoryInventory } from "@/components/category-inventory"
 import { ContactSection } from "@/components/contact-section"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { PageSeoSchema } from "@/components/page-seo-schema"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 export default function DumpTrucksPage() {
   return (
     <main>
+      <PageSeoSchema path="/dump-trucks" name="Dump Trucks and Tippers in Nigeria" description="Heavy-duty dump trucks and tippers for construction, quarrying, and mining operations in Nigeria." breadcrumbLabel="Dump Trucks" />
       <Header />
       <LandingHero 
         title="Heavy-Duty Dump Trucks & Tippers"

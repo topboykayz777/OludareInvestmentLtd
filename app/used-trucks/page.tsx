@@ -4,6 +4,7 @@ import { LandingHero } from "@/components/landing-hero"
 import { CategoryInventory } from "@/components/category-inventory"
 import { ContactSection } from "@/components/contact-section"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { PageSeoSchema } from "@/components/page-seo-schema"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -21,6 +22,7 @@ export const metadata: Metadata = {
 export default function UsedTrucksPage() {
   return (
     <main>
+      <PageSeoSchema path="/used-trucks" name="Used Trucks for Sale in Lagos" description="Used HOWO, Shacman, and heavy-duty truck sourcing in Lagos with inspection and delivery discussions." breadcrumbLabel="Used Trucks" />
       <Header />
       <LandingHero 
         title="Direct Port Used Trucks in Lagos"

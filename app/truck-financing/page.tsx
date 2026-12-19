@@ -4,6 +4,7 @@ import { LandingHero } from "@/components/landing-hero"
 import { ContactSection } from "@/components/contact-section"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { CreditCard, Building2, CheckCircle2, Clock } from "lucide-react"
+import { PageSeoSchema } from "@/components/page-seo-schema"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 export default function FinancingPage() {
   return (
     <main>
+      <PageSeoSchema path="/truck-financing" name="Truck Financing in Nigeria" description="Truck financing and payment arrangement discussions for verified corporate buyers in Nigeria." breadcrumbLabel="Truck Financing" />
       <Header />
       <LandingHero 
         title="Flexible Truck Financing Solutions"

@@ -6,6 +6,7 @@ import { ContactSection } from "@/components/contact-section"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { SourcingProcess } from "@/components/sourcing-process"
 import { TruckBuyingFaq } from "@/components/truck-buying-faq"
+import { PageSeoSchema } from "@/components/page-seo-schema"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
 export default function HowoTrucksPage() {
   return (
     <main>
+      <PageSeoSchema path="/howo-trucks" name="HOWO Trucks in Nigeria" description="HOWO truck supply and sourcing in Lagos for construction, quarrying, haulage, and logistics work." breadcrumbLabel="HOWO Trucks" />
       <Header />
       <LandingHero 
         title="HOWO 371 Price in Nigeria: 2026 Market Guide"

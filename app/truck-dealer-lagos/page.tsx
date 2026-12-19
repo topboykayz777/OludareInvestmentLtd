@@ -4,6 +4,7 @@ import { ContactSection } from "@/components/contact-section"
 import { Breadcrumbs } from "@/components/breadcrumbs"
 import { SourcingProcess } from "@/components/sourcing-process"
 import { TruckBuyingFaq } from "@/components/truck-buying-faq"
+import { PageSeoSchema } from "@/components/page-seo-schema"
 import { MapPin, Phone, MessageCircle, ShieldCheck, Truck } from "lucide-react"
 import type { Metadata } from "next"
 
@@ -21,6 +22,7 @@ const whatsappUrl = "https://wa.me/2348105955892?text=Hello%2C%20I%20want%20to%2
 export default function TruckDealerLagosPage() {
   return (
     <main>
+      <PageSeoSchema path="/truck-dealer-lagos" name="Truck Dealer in Lagos" description="Oludare Investment Ltd truck sourcing and sales support from Ojodu Berger, Lagos." breadcrumbLabel="Truck Dealer Lagos" />
       <Header />
       <section className="bg-primary py-20 text-white lg:py-28">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
