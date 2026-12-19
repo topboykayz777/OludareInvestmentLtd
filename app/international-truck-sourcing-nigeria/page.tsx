@@ -9,6 +9,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Truck Sourcing in Nigeria for International Buyers | Lagos Dealer",
+  alternates: { canonical: "/international-truck-sourcing-nigeria" },
   description: "Need a HOWO, Shacman, tipper, tractor head, or heavy machine in Nigeria? Contact Oludare Investment Ltd in Lagos to discuss availability, inspection, documents, and delivery options.",
   keywords: [
     "truck sourcing agent Nigeria", "buy truck in Nigeria from abroad", "heavy equipment sourcing Lagos", "HOWO truck Nigeria international buyer", "Shacman truck Nigeria international buyer", "truck procurement Nigeria"

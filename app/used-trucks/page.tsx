@@ -8,6 +8,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Used Trucks for Sale in Lagos | Direct Port Used HOWO & Shacman Tippers",
+  alternates: { canonical: "/used-trucks" },
   description: "Buy verified and inspected used trucks in Lagos. We stock direct port used HOWO 371 tippers and Shacman F3000 trucks at Ojodu Berger. Quality you can trust at affordable prices.",
   keywords: [
     "used trucks for sale in lagos", "used howo tipper price in ojodu berger", 

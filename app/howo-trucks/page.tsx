@@ -10,6 +10,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "HOWO 371 Price in Nigeria 2026 | Brand New Sinotruk HOWO Tippers Lagos",
+  alternates: { canonical: "/howo-trucks" },
     description: "Explore HOWO 371 and 420HP dump trucks, tractor heads, and CNG models supplied and sourced by Oludare Investment Ltd in Ojodu Berger, Lagos. Ask sales for current price and specification.",
   keywords: [
     "HOWO 371 price in nigeria", "howo 371 tipper price in lagos",

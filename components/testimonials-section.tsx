@@ -189,7 +189,7 @@ export function TestimonialsSection() {
         {/* Summary stats */}
         <div className="grid grid-cols-3 gap-4">
           <div className="rounded-xl border border-border bg-card p-4 text-center">
-            <p className="text-2xl font-bold text-accent">50+</p>
+            <p className="text-2xl font-bold text-accent">200+</p>
             <p className="text-xs text-muted-foreground mt-1">Trucks Sold</p>
           </div>
           <div className="rounded-xl border border-border bg-card p-4 text-center">

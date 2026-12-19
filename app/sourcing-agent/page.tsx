@@ -8,6 +8,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Trusted Truck Sourcing Agent Lagos | Independent Inspection Service Ojodu Berger",
+  alternates: { canonical: "/sourcing-agent" },
   description: "Don't get scammed buying trucks in Lagos. Oludare Investment Ltd is your independent sourcing agent at Ojodu Berger. We verify customs papers and conduct 50-point mechanical inspections for buyers nationwide.",
   keywords: [
     "truck sourcing agent lagos", "independent truck inspector ojodu berger", 

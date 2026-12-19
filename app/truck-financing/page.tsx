@@ -8,6 +8,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Truck Financing & Installment Payment in Nigeria | OIL",
+  alternates: { canonical: "/truck-financing" },
   description: "Flexible payment plans for heavy-duty trucks in Lagos. We offer financing options for corporate clients and construction firms. Get your fleet moving today.",
   keywords: ["truck financing Nigeria", "buy truck on installment Lagos", "truck loan Nigeria", "corporate truck lease Lagos", "HOWO financing"],
 }

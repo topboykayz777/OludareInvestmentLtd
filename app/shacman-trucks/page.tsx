@@ -10,6 +10,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Shacman F3000 & X3000 Trucks in Nigeria | Dealer Lagos 2026",
+  alternates: { canonical: "/shacman-trucks" },
   description: "Explore Shacman F3000 dump trucks and X3000 tractor heads in Lagos. Ask Oludare Investment Ltd about current availability, specifications, inspection, delivery, and direct sales contact.",
   keywords: [
     "shacman f3000 for sale nigeria", "shacman f3000 dump truck lagos", "shacman x3000 tractor head nigeria",

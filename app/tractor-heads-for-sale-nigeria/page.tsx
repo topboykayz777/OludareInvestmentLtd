@@ -9,6 +9,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Tractor Heads for Sale in Nigeria | HOWO & Shacman Lagos",
+  alternates: { canonical: "/tractor-heads-for-sale-nigeria" },
   description: "Find HOWO and Shacman tractor heads for haulage in Nigeria. Oludare Investment Ltd helps buyers in Lagos confirm available 6x4 tractor heads, specifications, inspection, and delivery.",
   keywords: [
     "tractor heads for sale Nigeria", "HOWO tractor head Nigeria", "Shacman tractor head Lagos", "6x4 tractor head Nigeria", "truck head for container haulage Lagos", "tractor head dealer Lagos"

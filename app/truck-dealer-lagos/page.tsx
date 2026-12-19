@@ -9,6 +9,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Truck Dealer in Lagos | HOWO, Shacman & Heavy Equipment in Ojodu Berger",
+  alternates: { canonical: "/truck-dealer-lagos" },
   description: "Visit Oludare Investment Ltd, a Lagos truck dealer at Ojodu Berger. Ask about available HOWO, Shacman, dump trucks, tractor heads, trailers, and heavy equipment.",
   keywords: [
     "truck dealer Lagos", "heavy duty truck dealer Lagos", "HOWO dealer Lagos", "Shacman dealer Lagos", "tipper dealer Ojodu Berger", "truck yard Lagos", "heavy equipment dealer Nigeria"

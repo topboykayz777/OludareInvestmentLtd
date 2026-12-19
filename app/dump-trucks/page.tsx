@@ -8,6 +8,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Dump Trucks for Sale in Lagos Nigeria | 6x4 & 8x4 Tippers",
+  alternates: { canonical: "/dump-trucks" },
   description: "Buy heavy-duty dump trucks in Nigeria. We stock HOWO 371 and Shacman F3000 tippers for construction and mining. Best prices at Ojodu Berger Lagos.",
   keywords: ["dump trucks Lagos", "tipper trucks Nigeria", "HOWO 371 tipper price", "Shacman dump truck Lagos", "sand trucks Nigeria"],
 }

@@ -8,6 +8,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Trailer Trucks & Low-Beds for Sale in Nigeria | Logistics Equipment",
+  alternates: { canonical: "/trailer-trucks" },
   description: "Premium trailer trucks, flatbeds, and low-bed trailers in Lagos. We supply 3-axle and 4-axle trailers for heavy equipment transport and long-haul logistics.",
   keywords: ["trailer trucks Lagos", "lowbed trailer Nigeria", "flatbed trailer price", "tractor head Lagos", "logistics trucks Nigeria"],
 }
