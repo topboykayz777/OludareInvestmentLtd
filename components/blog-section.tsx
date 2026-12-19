@@ -100,7 +100,7 @@ export function BlogSection() {
               <div>
                 <Link href={article.href}>
                   <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3.5 text-sm font-bold text-white hover:bg-primary/90 transition-all">
-                    Read Full 2026 Guide
+                    Read the 2026 Lagos Truck Buyer&apos;s Guide
                     <ArrowRight className="h-4 w-4" />
                   </button>
                 </Link>

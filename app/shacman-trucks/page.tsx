@@ -7,6 +7,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs"
 import { SourcingProcess } from "@/components/sourcing-process"
 import { TruckBuyingFaq } from "@/components/truck-buying-faq"
 import { PageSeoSchema } from "@/components/page-seo-schema"
+import { TruckProductSchema } from "@/components/truck-product-schema"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -26,6 +27,7 @@ export default function ShacmanTrucksPage() {
   return (
     <main>
       <PageSeoSchema path="/shacman-trucks" name="Shacman Trucks in Nigeria" description="Shacman F3000 and X3000 truck supply and sourcing in Lagos for demanding Nigerian operations." breadcrumbLabel="Shacman Trucks" />
+      <TruckProductSchema path="/shacman-trucks" name="Shacman Trucks" description="Shacman F3000 dump trucks and X3000 tractor heads supplied and sourced for quarrying, construction, mining, and long-haul work in Nigeria." image="/images/trucks/shacman-fleet-green.jpg" brand="Shacman" category="Heavy-duty trucks" />
       <Header />
       <LandingHero 
         title="Shacman F3000 & X3000 Availability & Buyer Guide 2026"

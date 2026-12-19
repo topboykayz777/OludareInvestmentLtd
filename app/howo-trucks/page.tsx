@@ -7,6 +7,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs"
 import { SourcingProcess } from "@/components/sourcing-process"
 import { TruckBuyingFaq } from "@/components/truck-buying-faq"
 import { PageSeoSchema } from "@/components/page-seo-schema"
+import { TruckProductSchema } from "@/components/truck-product-schema"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -25,6 +26,7 @@ export default function HowoTrucksPage() {
   return (
     <main>
       <PageSeoSchema path="/howo-trucks" name="HOWO Trucks in Nigeria" description="HOWO truck supply and sourcing in Lagos for construction, quarrying, haulage, and logistics work." breadcrumbLabel="HOWO Trucks" />
+      <TruckProductSchema path="/howo-trucks" name="Sinotruk HOWO Trucks" description="HOWO 371, 420HP, tractor head, CNG, and tipper configurations supplied and sourced for construction, quarrying, haulage, and logistics work in Nigeria." image="/images/trucks/howo-dump-white-fleet.jpg" brand="Sinotruk HOWO" category="Heavy-duty trucks" />
       <Header />
       <LandingHero 
         title="HOWO 371 Price in Nigeria: 2026 Market Guide"

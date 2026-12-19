@@ -8,6 +8,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Best Trucks to Buy in Lagos (2026): Models, Verified Yards & HOWO vs Shacman Guide | OIL",
+  alternates: { canonical: "/blog/best-trucks-to-buy-in-lagos-2026" },
   description: "The ultimate 2026 buyer's guide for heavy-duty trucks in Lagos. Learn the best HOWO and Shacman models to buy, where to buy in Ojodu Berger & Apapa, and how to avoid scams.",
   keywords: [
     "best truck to buy in lagos",
